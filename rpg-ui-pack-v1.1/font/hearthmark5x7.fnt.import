@@ -1,0 +1,17 @@
+[remap]
+
+importer="font_data_bmfont"
+type="FontFile"
+uid="uid://cl0ao7wb3fhgp"
+path="res://.godot/imported/hearthmark5x7.fnt-e3d9f23ab5d97bf6a9df116dd3d7ff6e.fontdata"
+
+[deps]
+
+source_file="res://rpg-ui-pack-v1.1/font/hearthmark5x7.fnt"
+dest_files=["res://.godot/imported/hearthmark5x7.fnt-e3d9f23ab5d97bf6a9df116dd3d7ff6e.fontdata"]
+
+[params]
+
+fallbacks=[]
+compress=true
+scaling_mode=2

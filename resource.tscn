@@ -1,0 +1,73 @@
+[gd_scene format=3 uid="uid://dnk7ogjjag10c"]
+
+[ext_resource type="Script" uid="uid://c7vqwnrf2yekj" path="res://resource.gd" id="1_ktr6j"]
+[ext_resource type="Texture2D" uid="uid://bqtn5pyk6tai0" path="res://rpg-ui-pack-v1.1/icons/A/gems/coin_pile.png" id="1_udj7j"]
+[ext_resource type="Texture2D" uid="uid://bo8ksyi2fkkkd" path="res://rpg-ui-pack-v1.1/icons/A/food/drumstick.png" id="2_ktr6j"]
+[ext_resource type="Texture2D" uid="uid://b3ku6e27xxfl3" path="res://rpg-ui-pack-v1.1/icons/A/materials/wood_log.png" id="3_7vugo"]
+[ext_resource type="Texture2D" uid="uid://da1ukppkx88h2" path="res://rpg-ui-pack-v1.1/icons/A/materials/iron_ore.png" id="4_xl3kv"]
+
+[node name="resource" type="CanvasLayer" unique_id=1799185046]
+script = ExtResource("1_ktr6j")
+
+[node name="Control" type="Control" parent="." unique_id=613902148]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="PanelContainer" type="PanelContainer" parent="Control" unique_id=1657470034]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -285.0
+offset_top = 54.0
+offset_right = 285.0
+offset_bottom = 115.0
+grow_horizontal = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="Control/PanelContainer" unique_id=283910602]
+layout_mode = 2
+
+[node name="gold" type="TextureRect" parent="Control/PanelContainer/HBoxContainer" unique_id=265081903]
+layout_mode = 2
+size_flags_horizontal = 3
+texture = ExtResource("1_udj7j")
+
+[node name="gold_ltext" type="Label" parent="Control/PanelContainer/HBoxContainer" unique_id=858563055]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "0"
+
+[node name="food" type="TextureRect" parent="Control/PanelContainer/HBoxContainer" unique_id=1800489788]
+layout_mode = 2
+size_flags_horizontal = 3
+texture = ExtResource("2_ktr6j")
+
+[node name="food_text" type="Label" parent="Control/PanelContainer/HBoxContainer" unique_id=753925725]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "0"
+
+[node name="wood" type="TextureRect" parent="Control/PanelContainer/HBoxContainer" unique_id=2121742638]
+layout_mode = 2
+size_flags_horizontal = 3
+texture = ExtResource("3_7vugo")
+
+[node name="wood_text" type="Label" parent="Control/PanelContainer/HBoxContainer" unique_id=643141825]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "0"
+
+[node name="rock" type="TextureRect" parent="Control/PanelContainer/HBoxContainer" unique_id=655258750]
+layout_mode = 2
+size_flags_horizontal = 3
+texture = ExtResource("4_xl3kv")
+
+[node name="rock_text" type="Label" parent="Control/PanelContainer/HBoxContainer" unique_id=920620566]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "0"

@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://dnyxqhg8mf4w1"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_owlq6"]
+radius = 17.720045
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_ckdos"]
+radius = 14.0
+
+[node name="damage_mobs" type="Node2D" unique_id=301489537]
+
+[node name="HurtBox" type="Area2D" parent="." unique_id=1867753077]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="HurtBox" unique_id=1265247269]
+shape = SubResource("CircleShape2D_owlq6")
+
+[node name="HitBox" type="Area2D" parent="." unique_id=1623677834]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="HitBox" unique_id=258350800]
+position = Vector2(29, 0)
+shape = SubResource("CircleShape2D_ckdos")

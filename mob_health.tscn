@@ -1,0 +1,32 @@
+[gd_scene format=3 uid="uid://1r860vssw1ec"]
+
+[ext_resource type="Script" uid="uid://dfmfca4ke8awj" path="res://mob_health.gd" id="1_bqydb"]
+[ext_resource type="Texture2D" uid="uid://d1tpi1pt7v6bw" path="res://FUDZs Pixel bars/Sprites/Saturated/Skull_empty.png" id="1_rdir2"]
+[ext_resource type="Texture2D" uid="uid://c2cpir7xtw8lb" path="res://FUDZs Pixel bars/Sprites/Saturated/Skull_frame.png" id="2_bqydb"]
+[ext_resource type="Texture2D" uid="uid://bsbhrshmda3lo" path="res://FUDZs Pixel bars/Sprites/Saturated/Skull_filling.png" id="3_rdir2"]
+
+[node name="mob_health" type="Node2D" unique_id=1700684535]
+script = ExtResource("1_bqydb")
+
+[node name="health_bar" type="TextureProgressBar" parent="." unique_id=130312978]
+modulate = Color(1, 1, 1, 0.62352943)
+offset_left = -149.0
+offset_top = -94.0
+offset_right = 155.80002
+offset_bottom = 33.0
+value = 100.0
+nine_patch_stretch = true
+texture_under = ExtResource("1_rdir2")
+texture_over = ExtResource("2_bqydb")
+texture_progress = ExtResource("3_rdir2")
+
+[node name="damagetext" type="Label" parent="." unique_id=1121152336]
+offset_left = -71.0
+offset_top = -105.0
+offset_right = 68.0
+offset_bottom = 36.0
+theme_override_colors/font_color = Color(1, 0.03529412, 0, 1)
+theme_override_font_sizes/font_size = 50
+text = "20
+"
+horizontal_alignment = 1

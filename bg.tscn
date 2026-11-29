@@ -1,0 +1,44 @@
+[gd_scene format=3 uid="uid://4iecn7sk5a58"]
+
+[ext_resource type="Script" uid="uid://dj8os38pimk4p" path="res://bg.gd" id="1_iq1of"]
+[ext_resource type="Texture2D" uid="uid://g5qr0rdw8tgw" path="res://Fantasy Forest Tiles/Background/BG-1.png" id="2_iq1of"]
+[ext_resource type="Texture2D" uid="uid://b7kk4enprtetc" path="res://Fantasy Forest Tiles/Background/BG-2.png" id="3_36ycx"]
+[ext_resource type="Texture2D" uid="uid://r750aqi8lpf" path="res://Fantasy Forest Tiles/Background/BG-3.png" id="4_plmvg"]
+[ext_resource type="Texture2D" uid="uid://6ebywear4xg5" path="res://Fantasy Forest Tiles/Background/BG-4.png" id="5_36ycx"]
+
+[node name="BG" type="ParallaxBackground" unique_id=1123209688]
+script = ExtResource("1_iq1of")
+
+[node name="ParallaxLayer" type="ParallaxLayer" parent="." unique_id=528910854]
+motion_scale = Vector2(0.2, 1)
+motion_mirroring = Vector2(1100, 0)
+
+[node name="Bg1" type="Sprite2D" parent="ParallaxLayer" unique_id=1886441167]
+position = Vector2(577.50006, 323.50003)
+scale = Vector2(1.7953124, 1.7916669)
+texture = ExtResource("2_iq1of")
+
+[node name="ParallaxLayer2" type="ParallaxLayer" parent="." unique_id=1226826056]
+motion_scale = Vector2(0.5, 1)
+motion_mirroring = Vector2(1100, 0)
+
+[node name="Bg2" type="Sprite2D" parent="ParallaxLayer2" unique_id=1558192556]
+position = Vector2(577, 324)
+scale = Vector2(1.7937499, 1.7944444)
+texture = ExtResource("3_36ycx")
+
+[node name="ParallaxLayer3" type="ParallaxLayer" parent="." unique_id=585795618]
+motion_mirroring = Vector2(1100, 0)
+
+[node name="Bg3" type="Sprite2D" parent="ParallaxLayer3" unique_id=1033799476]
+position = Vector2(579.5, 324)
+scale = Vector2(1.7890626, 1.7888889)
+texture = ExtResource("4_plmvg")
+
+[node name="ParallaxLayer4" type="ParallaxLayer" parent="." unique_id=423005321]
+motion_mirroring = Vector2(1100, 0)
+
+[node name="Bg4" type="Sprite2D" parent="ParallaxLayer4" unique_id=950628025]
+position = Vector2(577, 323)
+scale = Vector2(1.79375, 1.7888888)
+texture = ExtResource("5_36ycx")

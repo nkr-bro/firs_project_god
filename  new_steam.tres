@@ -1,0 +1,21 @@
+[gd_resource type="Theme" format=3 uid="uid://bpmsdymtvv53i"]
+
+[ext_resource type="FontFile" uid="uid://cnmpx8is6jsom" path="res://RuslanDisplay-Regular.ttf" id="1_3334s"]
+[ext_resource type="Texture2D" uid="uid://mmsjw1b5b55l" path="res://rpg-ui-pack-v1.1/ui/panels/panel_wood_c.png" id="2_d6agg"]
+[ext_resource type="Texture2D" uid="uid://b2kc2qjcof5hy" path="res://rpg-ui-pack-v1.1/ui/panels/panel_wood_a.png" id="2_hklc2"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_d6agg"]
+texture = ExtResource("2_hklc2")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_ki7hv"]
+texture = ExtResource("2_d6agg")
+texture_margin_left = 10.0
+texture_margin_top = 10.0
+texture_margin_right = 10.0
+texture_margin_bottom = 10.0
+
+[resource]
+default_font = ExtResource("1_3334s")
+Label/fonts/font = ExtResource("1_3334s")
+Panel/styles/panel = SubResource("StyleBoxTexture_d6agg")
+PanelContainer/styles/panel = SubResource("StyleBoxTexture_ki7hv")

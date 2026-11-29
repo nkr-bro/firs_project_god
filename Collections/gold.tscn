@@ -1,0 +1,67 @@
+[gd_scene format=3 uid="uid://c7q32khaoxq5w"]
+
+[ext_resource type="Script" uid="uid://lmjofw2q2p8c" path="res://Collections/gold.gd" id="1_b774e"]
+[ext_resource type="Texture2D" uid="uid://b2e408hldfso" path="res://Coin_Gems/MonedaD.png" id="1_cm2hx"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_b774e"]
+atlas = ExtResource("1_cm2hx")
+region = Rect2(0, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_l0qoq"]
+atlas = ExtResource("1_cm2hx")
+region = Rect2(16, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2136i"]
+atlas = ExtResource("1_cm2hx")
+region = Rect2(32, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2h0st"]
+atlas = ExtResource("1_cm2hx")
+region = Rect2(48, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_e1qqi"]
+atlas = ExtResource("1_cm2hx")
+region = Rect2(64, 0, 16, 16)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_bu5b7"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_b774e")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_l0qoq")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_2136i")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_2h0st")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_e1qqi")
+}],
+"loop": 1,
+"name": &"idle",
+"speed": 7.0
+}]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_bnh22"]
+
+[node name="gold" type="Area2D" unique_id=1786414172]
+scale = Vector2(2, 2)
+script = ExtResource("1_b774e")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1802279893]
+position = Vector2(2, -2)
+scale = Vector2(1, 1.0000001)
+sprite_frames = SubResource("SpriteFrames_bu5b7")
+animation = &"idle"
+autoplay = "idle"
+frame_progress = 0.18881999
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=706221766]
+position = Vector2(1, -2)
+shape = SubResource("CircleShape2D_bnh22")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

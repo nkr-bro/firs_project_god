@@ -1,0 +1,67 @@
+[gd_scene format=3 uid="uid://bterid1gj10n0"]
+
+[node name="PauseMenu" type="Control" unique_id=450958033]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Panel" type="Panel" parent="." unique_id=222242279]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -176.0
+offset_top = -225.0
+offset_right = 176.0
+offset_bottom = 225.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Panel" unique_id=1132305297]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -107.0
+offset_top = -29.0
+offset_right = 109.0
+offset_bottom = 149.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="reume" type="Button" parent="Panel/VBoxContainer" unique_id=1882256428]
+layout_mode = 2
+text = "Resume"
+
+[node name="save" type="Button" parent="Panel/VBoxContainer" unique_id=695829555]
+layout_mode = 2
+text = "Save"
+
+[node name="load" type="Button" parent="Panel/VBoxContainer" unique_id=327274171]
+layout_mode = 2
+text = "Load"
+
+[node name="quit" type="Button" parent="Panel/VBoxContainer" unique_id=1898185281]
+layout_mode = 2
+text = "Quit"
+
+[node name="Label" type="Label" parent="Panel" unique_id=795756018]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -67.0
+offset_top = 84.0
+offset_right = 72.50877
+offset_bottom = 140.0
+grow_horizontal = 2
+theme_override_font_sizes/font_size = 40
+text = "MENU"
+horizontal_alignment = 1

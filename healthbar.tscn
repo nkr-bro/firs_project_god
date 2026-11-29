@@ -1,0 +1,40 @@
+[gd_scene format=3 uid="uid://drg2883u8vkpg"]
+
+[ext_resource type="Script" uid="uid://svwgg6afpse6" path="res://healthbar.gd" id="1_3uge5"]
+[ext_resource type="Texture2D" uid="uid://d4a5j6ub4p4dk" path="res://FUDZs Pixel bars/Sprites/Saturated/health_empty.png" id="1_bq16f"]
+[ext_resource type="Texture2D" uid="uid://bxuadft8plrrj" path="res://FUDZs Pixel bars/Sprites/Saturated/health_frame.png" id="2_3uge5"]
+[ext_resource type="Texture2D" uid="uid://m77si5pyfbom" path="res://FUDZs Pixel bars/Sprites/Saturated/health_filling.png" id="3_jjlew"]
+[ext_resource type="Texture2D" uid="uid://ciygw8eg7uq1m" path="res://FUDZs Pixel bars/Sprites/Saturated/stamina_empty.png" id="5_3uly1"]
+[ext_resource type="Texture2D" uid="uid://dta3vgvuqg36l" path="res://FUDZs Pixel bars/Sprites/Saturated/stamina_frame.png" id="6_ift51"]
+[ext_resource type="Texture2D" uid="uid://cus7s42bg1hol" path="res://FUDZs Pixel bars/Sprites/Saturated/stamina_filling.png" id="7_kncug"]
+
+[node name="stats" type="CanvasLayer" unique_id=1523994176]
+script = ExtResource("1_3uge5")
+
+[node name="healthbar" type="TextureProgressBar" parent="." unique_id=1992927133]
+offset_left = 45.0
+offset_top = 60.0
+offset_right = 293.0
+offset_bottom = 149.0
+value = 100.0
+nine_patch_stretch = true
+texture_under = ExtResource("1_bq16f")
+texture_over = ExtResource("2_3uge5")
+texture_progress = ExtResource("3_jjlew")
+
+[node name="Stamina" type="TextureProgressBar" parent="." unique_id=1201427253]
+offset_left = 57.0
+offset_top = 166.0
+offset_right = 272.0
+offset_bottom = 246.0
+value = 50.0
+nine_patch_stretch = true
+texture_under = ExtResource("5_3uly1")
+texture_over = ExtResource("6_ift51")
+texture_progress = ExtResource("7_kncug")
+
+[node name="health" type="Timer" parent="." unique_id=1806456596]
+wait_time = 4.0
+autostart = true
+
+[connection signal="timeout" from="health" to="." method="_on_health_timeout"]
