@@ -1,0 +1,162 @@
+[gd_scene format=3 uid="uid://0jsyxlaqr5nh"]
+
+[ext_resource type="Script" uid="uid://cognwuwotwiq0" path="res://conratcts.gd" id="1_d26m2"]
+[ext_resource type="Texture2D" uid="uid://g5qr0rdw8tgw" path="res://Fantasy Forest Tiles/Background/BG-1.png" id="1_goy4x"]
+[ext_resource type="Texture2D" uid="uid://b7kk4enprtetc" path="res://Fantasy Forest Tiles/Background/BG-2.png" id="2_d26m2"]
+[ext_resource type="Texture2D" uid="uid://r750aqi8lpf" path="res://Fantasy Forest Tiles/Background/BG-3.png" id="3_68w87"]
+[ext_resource type="Texture2D" uid="uid://6ebywear4xg5" path="res://Fantasy Forest Tiles/Background/BG-4.png" id="4_nual6"]
+
+[node name="conratcts" type="Control" unique_id=1857173593]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_d26m2")
+
+[node name="Bg1" type="Sprite2D" parent="." unique_id=1004418933]
+position = Vector2(579.5, 327.5)
+scale = Vector2(1.8046874, 1.8194444)
+texture = ExtResource("1_goy4x")
+
+[node name="Bg2" type="Sprite2D" parent="." unique_id=668993853]
+position = Vector2(574.5, 327.00003)
+scale = Vector2(1.7984374, 1.8222224)
+texture = ExtResource("2_d26m2")
+
+[node name="Bg3" type="Sprite2D" parent="." unique_id=204846708]
+position = Vector2(574, 325.5)
+scale = Vector2(1.8, 1.813889)
+texture = ExtResource("3_68w87")
+
+[node name="Bg4" type="Sprite2D" parent="." unique_id=922541566]
+position = Vector2(581.00006, 327.5)
+scale = Vector2(1.8218751, 1.8138888)
+texture = ExtResource("4_nual6")
+
+[node name="back" type="Button" parent="." unique_id=303705590]
+layout_mode = 0
+offset_right = 152.0
+offset_bottom = 57.0
+theme_override_font_sizes/font_size = 30
+text = "BACK"
+
+[node name="Button" type="Button" parent="." unique_id=946901033]
+layout_mode = 0
+offset_left = 62.0
+offset_top = 321.0
+offset_right = 352.0
+offset_bottom = 597.0
+theme_override_font_sizes/font_size = 20
+text = "Skeleton Hunt
+
+Defeat 8 skeletons.
+
+20 GOLD"
+
+[node name="Button2" type="Button" parent="." unique_id=2105546721]
+layout_mode = 0
+offset_left = 393.0
+offset_top = 323.0
+offset_right = 751.0
+offset_bottom = 599.0
+theme_override_font_sizes/font_size = 20
+text = "Hold the Line
+
+	Successfully block 5 attacks.
+25 GOLD"
+
+[node name="Button3" type="Button" parent="." unique_id=527455128]
+layout_mode = 0
+offset_left = 778.0
+offset_top = 321.0
+offset_right = 1135.0
+offset_bottom = 597.0
+text = "Combo Master
+Land 3 combo finishers on skeletons.
+30 Gold"
+
+[node name="Label" type="Label" parent="." unique_id=1592624244]
+layout_mode = 0
+offset_left = 421.0
+offset_top = 43.0
+offset_right = 732.0
+offset_bottom = 166.0
+theme_override_font_sizes/font_size = 50
+text = "CONTRACTS"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Label2" type="Label" parent="." unique_id=512528643]
+layout_mode = 0
+offset_left = 421.0
+offset_top = 43.0
+offset_right = 732.0
+offset_bottom = 166.0
+theme_override_font_sizes/font_size = 50
+text = "CONTRACTS"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=2022378788]
+layout_mode = 0
+offset_left = 143.0
+offset_top = 603.0
+offset_right = 293.0
+offset_bottom = 631.0
+color = Color(1, 0, 1, 1)
+
+[node name="ColorRect2" type="ColorRect" parent="." unique_id=213467347]
+layout_mode = 0
+offset_left = 484.0
+offset_top = 604.0
+offset_right = 634.0
+offset_bottom = 632.0
+color = Color(1, 0, 1, 1)
+
+[node name="ColorRect3" type="ColorRect" parent="." unique_id=1307727586]
+layout_mode = 0
+offset_left = 883.0
+offset_top = 607.0
+offset_right = 1033.0
+offset_bottom = 635.0
+color = Color(1, 0, 1, 1)
+
+[node name="hurt_kils" type="Label" parent="." unique_id=1530459010]
+layout_mode = 0
+offset_left = 143.0
+offset_top = 603.0
+offset_right = 292.0
+offset_bottom = 631.0
+theme_override_colors/font_color = Color(1, 1, 0, 1)
+text = "defeated: 0 / 8"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="block" type="Label" parent="." unique_id=1213096336]
+layout_mode = 0
+offset_left = 484.0
+offset_top = 606.0
+offset_right = 633.0
+offset_bottom = 634.0
+theme_override_colors/font_color = Color(1, 1, 0, 1)
+text = "BLOCKED 0/5"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="combo" type="Label" parent="." unique_id=2105134276]
+layout_mode = 0
+offset_left = 883.0
+offset_top = 608.0
+offset_right = 1032.0
+offset_bottom = 636.0
+theme_override_colors/font_color = Color(1, 1, 0, 1)
+text = "COMBO 0/3"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[connection signal="pressed" from="back" to="." method="_on_back_pressed"]
+[connection signal="pressed" from="Button" to="." method="_on_button_pressed"]
+[connection signal="pressed" from="Button2" to="." method="_on_button_2_pressed"]
+[connection signal="pressed" from="Button3" to="." method="_on_button_3_pressed"]

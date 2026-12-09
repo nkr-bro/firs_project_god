@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://cbvcqcenrspsa"]
+
+[ext_resource type="Texture2D" uid="uid://cn3vj45fdgauw" path="res://Fantasy Forest Tiles/Enemies/Slime-jumping-Sheet.png" id="1_56id5"]
+
+[node name="met" type="Node2D" unique_id=979422570]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1970070997]
+texture = ExtResource("1_56id5")

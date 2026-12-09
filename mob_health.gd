@@ -22,13 +22,13 @@ func _ready() -> void:
 	 
 func _on_damage_recevied(player_damage):
 	player_dmg = player_damage
-	print("signal" , player_dmg)
 func take_damage(damage: int) -> void:
+	
 	if health <= 0:
 		return
 	player_dmg = damage
-	health -= player_dmg
-	print("skeleton hp" , health)
+	health = maxi(0,health-player_dmg)
+	
 	damage_text.text = str(player_dmg)
 	damage_text.show()
 	

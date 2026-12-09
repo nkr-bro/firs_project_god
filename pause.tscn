@@ -1,0 +1,136 @@
+[gd_scene format=3 uid="uid://ocuapxdb7fco"]
+
+[ext_resource type="Texture2D" uid="uid://bypn0sr465wci" path="res://stringstar fields/background_0.png" id="1_6eyaj"]
+[ext_resource type="Script" uid="uid://bmb3md2iqsg51" path="res://pause.gd" id="1_8u653"]
+[ext_resource type="Texture2D" uid="uid://5f52cwjv5i3d" path="res://stringstar fields/background_1.png" id="2_8u653"]
+[ext_resource type="Texture2D" uid="uid://d4hyb64r7wb7e" path="res://stringstar fields/background_2.png" id="3_bwtow"]
+
+[node name="Control" type="Control" unique_id=2068071468]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_8u653")
+
+[node name="Background0" type="Sprite2D" parent="." unique_id=1950482715]
+position = Vector2(576, 323.99997)
+scale = Vector2(3.9999995, 3.5999997)
+texture = ExtResource("1_6eyaj")
+
+[node name="Background1" type="Sprite2D" parent="." unique_id=644011279]
+position = Vector2(585, 324.00003)
+scale = Vector2(4.034722, 3.6333332)
+texture = ExtResource("2_8u653")
+
+[node name="Background2" type="Sprite2D" parent="." unique_id=1231293185]
+position = Vector2(584.5, 326)
+scale = Vector2(4.0798616, 3.6333332)
+texture = ExtResource("3_bwtow")
+
+[node name="Button" type="Button" parent="." unique_id=507862873]
+layout_mode = 0
+offset_left = 104.0
+offset_top = 196.0
+offset_right = 282.0
+offset_bottom = 316.0
+text = "DAMAGE + 5
+
+20GOLD"
+
+[node name="Button8" type="Button" parent="." unique_id=890142113]
+layout_mode = 0
+offset_left = 389.0
+offset_top = 345.0
+offset_right = 666.0
+offset_bottom = 465.0
+text = "QUICK CAST
+Frost Bolt cooldown: 5s → 3s
+30 GOLD"
+
+[node name="Button9" type="Button" parent="." unique_id=1665092225]
+layout_mode = 0
+offset_left = 96.0
+offset_top = 484.0
+offset_right = 422.0
+offset_bottom = 604.0
+text = "DEEP FREEZE
+Frost Bolt slow duration: 2s → 4s
+40 GOLD"
+
+[node name="Button4" type="Button" parent="." unique_id=915441359]
+layout_mode = 0
+offset_left = 100.0
+offset_top = 344.0
+offset_right = 325.0
+offset_bottom = 432.0
+text = "STAMINA REGENRATED + 3
+
+25 GOLD"
+
+[node name="Button2" type="Button" parent="." unique_id=327903293]
+layout_mode = 0
+offset_left = 308.0
+offset_top = 199.0
+offset_right = 486.0
+offset_bottom = 313.0
+text = "SPEED + 30
+
+15 GOLD"
+
+[node name="Button5" type="Button" parent="." unique_id=41807984]
+layout_mode = 0
+offset_left = 508.0
+offset_top = 201.0
+offset_right = 714.0
+offset_bottom = 313.0
+text = "HEALTH 30 HP
+
+10 GOLD"
+
+[node name="Label" type="Label" parent="." unique_id=868104459]
+layout_mode = 0
+offset_left = 440.0
+offset_top = 18.0
+offset_right = 801.0
+offset_bottom = 185.0
+theme_override_font_sizes/font_size = 50
+text = "MAGAZINE"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Button3" type="Button" parent="." unique_id=1806953892]
+layout_mode = 0
+offset_right = 125.0
+offset_bottom = 63.0
+text = "back"
+
+[node name="Button6" type="Button" parent="." unique_id=1006394014]
+layout_mode = 0
+offset_left = 955.0
+offset_top = 5.0
+offset_right = 1147.0
+offset_bottom = 49.0
+text = "+100 GOLD FROM TEST"
+
+[node name="Button7" type="Button" parent="." unique_id=1816851165]
+layout_mode = 0
+offset_left = 864.0
+offset_top = 206.0
+offset_right = 1116.0
+offset_bottom = 617.0
+theme_override_font_sizes/font_size = 40
+text = "GO
+TO
+CONTRACTS"
+
+[connection signal="pressed" from="Button" to="." method="_on_button_pressed"]
+[connection signal="pressed" from="Button8" to="." method="_on_button_8_pressed"]
+[connection signal="pressed" from="Button9" to="." method="_on_button_9_pressed"]
+[connection signal="pressed" from="Button4" to="." method="_on_button_4_pressed"]
+[connection signal="pressed" from="Button2" to="." method="_on_button_2_pressed"]
+[connection signal="pressed" from="Button5" to="." method="_on_button_5_pressed"]
+[connection signal="pressed" from="Button3" to="." method="_on_button_3_pressed"]
+[connection signal="pressed" from="Button6" to="." method="_on_button_6_pressed"]
+[connection signal="pressed" from="Button7" to="." method="_on_button_7_pressed"]

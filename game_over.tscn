@@ -1,0 +1,42 @@
+[gd_scene format=3 uid="uid://cbvdxy2qmb4iv"]
+
+[ext_resource type="Script" uid="uid://byknsdvs4jf7y" path="res://game_over.gd" id="1_y26ei"]
+[ext_resource type="Texture2D" uid="uid://bypn0sr465wci" path="res://stringstar fields/background_0.png" id="2_8u835"]
+[ext_resource type="Texture2D" uid="uid://5f52cwjv5i3d" path="res://stringstar fields/background_1.png" id="3_ftari"]
+[ext_resource type="Texture2D" uid="uid://d4hyb64r7wb7e" path="res://stringstar fields/background_2.png" id="4_28vn7"]
+
+[node name="GameOver" type="Control" unique_id=1499532222]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_y26ei")
+
+[node name="Background0" type="Sprite2D" parent="." unique_id=158888694]
+position = Vector2(575.99994, 332.00003)
+scale = Vector2(3.944444, 3.6666665)
+texture = ExtResource("2_8u835")
+
+[node name="Background1" type="Sprite2D" parent="." unique_id=500432042]
+position = Vector2(575.5001, 323)
+scale = Vector2(3.9409723, 3.6555555)
+texture = ExtResource("3_ftari")
+
+[node name="Background2" type="Sprite2D" parent="." unique_id=262973632]
+position = Vector2(583, 328)
+scale = Vector2(4.006944, 3.6444447)
+texture = ExtResource("4_28vn7")
+
+[node name="stats_r" type="Label" parent="." unique_id=857115420]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 32
+text = "GAME OWER"
+horizontal_alignment = 1
+vertical_alignment = 1

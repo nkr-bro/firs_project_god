@@ -483,6 +483,18 @@ shape = SubResource("CircleShape2D_apopc")
 
 [node name="stats" parent="." unique_id=1523994176 instance=ExtResource("12_5htga")]
 
+[node name="frost_c" type="Label" parent="stats" unique_id=282372972]
+offset_left = 57.0
+offset_top = 250.0
+offset_right = 97.0
+offset_bottom = 269.0
+
+[node name="real_c" type="Label" parent="stats" unique_id=612680249]
+offset_left = 56.0
+offset_top = 287.0
+offset_right = 96.0
+offset_bottom = 306.0
+
 [node name="healthtext" type="Label" parent="." unique_id=1275201638]
 offset_left = -22.0
 offset_top = -43.0

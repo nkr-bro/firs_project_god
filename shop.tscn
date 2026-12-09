@@ -181,9 +181,6 @@ animations = [{
 "speed": 10.0
 }]
 
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_owlq6"]
-size = Vector2(94, 24)
-
 [node name="shop" type="Area2D" unique_id=236386317]
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=271473027]
@@ -196,7 +193,3 @@ autoplay = "default"
 frame_progress = 0.7371107
 
 [node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=2063342061]
-
-[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=846673736]
-position = Vector2(-1, 32)
-shape = SubResource("RectangleShape2D_owlq6")

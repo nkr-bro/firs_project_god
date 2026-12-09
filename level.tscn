@@ -15,6 +15,8 @@
 [ext_resource type="Texture2D" uid="uid://c2k1p2bhlegcc" path="res://FREE Textures Of Light/Light_alpha/256x256/256x256 textures (1).png" id="12_aicyk"]
 [ext_resource type="PackedScene" uid="uid://bterid1gj10n0" path="res://pause_menu.tscn" id="12_v5j5c"]
 [ext_resource type="Script" uid="uid://bo71f7m4pe74" path="res://coin_save.gd" id="15_5pxul"]
+[ext_resource type="PackedScene" uid="uid://ocuapxdb7fco" path="res://pause.tscn" id="16_5pxul"]
+[ext_resource type="PackedScene" uid="uid://0jsyxlaqr5nh" path="res://conratcts.tscn" id="17_fedht"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_aicyk"]
 texture = ExtResource("6_2orkt")
@@ -307,6 +309,9 @@ var gold = preload(\"res://Collections/gold.tscn\")
 [sub_resource type="OccluderPolygon2D" id="OccluderPolygon2D_bnh22"]
 polygon = PackedVector2Array(-945, 598, -5149, 593, -5149, 605, 5247, 609, 5248, 594, -5152, 592)
 
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_bnh22"]
+size = Vector2(97.5, 93)
+
 [node name="Level" type="Node2D" unique_id=1532869923]
 script = ExtResource("1_2orkt")
 
@@ -436,6 +441,151 @@ position = Vector2(70, 449)
 [node name="coin_save" type="Node2D" parent="." unique_id=2081708290]
 script = ExtResource("15_5pxul")
 
+[node name="on_magain" type="Area2D" parent="." unique_id=1934490420]
+collision_mask = 2
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="on_magain" unique_id=665463271]
+z_index = 1
+position = Vector2(29.75, 545.5)
+shape = SubResource("RectangleShape2D_bnh22")
+
+[node name="shop2" type="CanvasLayer" parent="." unique_id=1951225075]
+layer = 10
+
+[node name="Control" parent="shop2" unique_id=2068071468 instance=ExtResource("16_5pxul")]
+process_mode = 3
+visible = false
+z_index = 5
+
+[node name="Contracts" parent="shop2" unique_id=1857173593 instance=ExtResource("17_fedht")]
+process_mode = 3
+visible = false
+
+[node name="SpawnPoints" type="Node2D" parent="." unique_id=1879077412]
+
+[node name="Marker2D" type="Marker2D" parent="SpawnPoints" unique_id=1723856643]
+position = Vector2(-450, 504)
+
+[node name="Marker2D2" type="Marker2D" parent="SpawnPoints" unique_id=1677796725]
+position = Vector2(-1324, 489)
+
+[node name="Marker2D3" type="Marker2D" parent="SpawnPoints" unique_id=816606027]
+position = Vector2(-1898, 474)
+
+[node name="Marker2D4" type="Marker2D" parent="SpawnPoints" unique_id=562073742]
+position = Vector2(-2303, 471)
+
+[node name="Marker2D5" type="Marker2D" parent="SpawnPoints" unique_id=1608166335]
+position = Vector2(-116, 463)
+
+[node name="Marker2D6" type="Marker2D" parent="SpawnPoints" unique_id=822744026]
+position = Vector2(-833, 457)
+
+[node name="Marker2D7" type="Marker2D" parent="SpawnPoints" unique_id=159680023]
+position = Vector2(1070, 457)
+
+[node name="Marker2D8" type="Marker2D" parent="SpawnPoints" unique_id=1013924972]
+position = Vector2(1469, 455)
+
+[node name="Marker2D9" type="Marker2D" parent="SpawnPoints" unique_id=1623912630]
+position = Vector2(1821, 455)
+
+[node name="Marker2D10" type="Marker2D" parent="SpawnPoints" unique_id=1674147830]
+position = Vector2(2118, 455)
+
+[node name="Marker2D11" type="Marker2D" parent="SpawnPoints" unique_id=547554562]
+position = Vector2(2319, 455)
+
+[node name="Marker2D12" type="Marker2D" parent="SpawnPoints" unique_id=1943488815]
+position = Vector2(2645, 455)
+
+[node name="Marker2D13" type="Marker2D" parent="SpawnPoints" unique_id=1049004429]
+position = Vector2(861, 471)
+
+[node name="Marker2D14" type="Marker2D" parent="SpawnPoints" unique_id=809226445]
+position = Vector2(713, 474)
+
+[node name="Marker2D15" type="Marker2D" parent="SpawnPoints" unique_id=526684514]
+position = Vector2(357, 466)
+
+[node name="Marker2D16" type="Marker2D" parent="SpawnPoints" unique_id=1999983639]
+position = Vector2(357, 466)
+
+[node name="Marker2D17" type="Marker2D" parent="SpawnPoints" unique_id=552255902]
+position = Vector2(-1033, 466)
+
+[node name="Marker2D18" type="Marker2D" parent="SpawnPoints" unique_id=383696769]
+position = Vector2(-1726, 466)
+
+[node name="Marker2D19" type="Marker2D" parent="SpawnPoints" unique_id=1828215074]
+position = Vector2(-2641, 449)
+
+[node name="Marker2D20" type="Marker2D" parent="SpawnPoints" unique_id=1416305599]
+position = Vector2(-2932, 446)
+
+[node name="Marker2D21" type="Marker2D" parent="SpawnPoints" unique_id=474884425]
+position = Vector2(-3197, 446)
+
+[node name="Marker2D22" type="Marker2D" parent="SpawnPoints" unique_id=1779602387]
+position = Vector2(-3496, 446)
+
+[node name="Marker2D23" type="Marker2D" parent="SpawnPoints" unique_id=1083947460]
+position = Vector2(-3841, 429)
+
+[node name="Marker2D24" type="Marker2D" parent="SpawnPoints" unique_id=808861924]
+position = Vector2(-4071, 429)
+
+[node name="Marker2D25" type="Marker2D" parent="SpawnPoints" unique_id=1314508743]
+position = Vector2(-4402, 429)
+
+[node name="Marker2D26" type="Marker2D" parent="SpawnPoints" unique_id=1696435209]
+position = Vector2(-4675, 429)
+
+[node name="Marker2D27" type="Marker2D" parent="SpawnPoints" unique_id=1410449640]
+position = Vector2(-4922, 415)
+
+[node name="Marker2D28" type="Marker2D" parent="SpawnPoints" unique_id=1124225315]
+position = Vector2(-4922, 415)
+
+[node name="Marker2D29" type="Marker2D" parent="SpawnPoints" unique_id=1986723813]
+position = Vector2(2852, 471)
+
+[node name="Marker2D30" type="Marker2D" parent="SpawnPoints" unique_id=1267565272]
+position = Vector2(3062, 455)
+
+[node name="Marker2D31" type="Marker2D" parent="SpawnPoints" unique_id=1540052193]
+position = Vector2(3335, 449)
+
+[node name="Marker2D32" type="Marker2D" parent="SpawnPoints" unique_id=136021544]
+position = Vector2(3692, 440)
+
+[node name="Marker2D33" type="Marker2D" parent="SpawnPoints" unique_id=834095052]
+position = Vector2(4063, 440)
+
+[node name="Marker2D34" type="Marker2D" parent="SpawnPoints" unique_id=1712775071]
+position = Vector2(4331, 432)
+
+[node name="Marker2D35" type="Marker2D" parent="SpawnPoints" unique_id=254785773]
+position = Vector2(4622, 426)
+
+[node name="Marker2D36" type="Marker2D" parent="SpawnPoints" unique_id=51565384]
+position = Vector2(4826, 426)
+
+[node name="Marker2D37" type="Marker2D" parent="SpawnPoints" unique_id=1522762593]
+position = Vector2(5140, 426)
+
+[node name="Marker2D38" type="Marker2D" parent="SpawnPoints" unique_id=616041468]
+position = Vector2(5140, 426)
+
+[node name="Marker2D39" type="Marker2D" parent="SpawnPoints" unique_id=196103761]
+position = Vector2(1725, 337)
+
+[node name="Marker2D40" type="Marker2D" parent="SpawnPoints" unique_id=1776072367]
+position = Vector2(1889, 337)
+
+[node name="Marker2D41" type="Marker2D" parent="SpawnPoints" unique_id=755506250]
+position = Vector2(2182, 337)
+
 [connection signal="pressed" from="CanvasLayer/PauseMenu/Panel/VBoxContainer/reume" to="Manager" method="_on_reume_pressed"]
 [connection signal="pressed" from="CanvasLayer/PauseMenu/Panel/VBoxContainer/save" to="Manager" method="_on_save_pressed"]
 [connection signal="pressed" from="CanvasLayer/PauseMenu/Panel/VBoxContainer/load" to="Manager" method="_on_load_pressed"]
@@ -444,5 +594,7 @@ script = ExtResource("15_5pxul")
 [connection signal="timeout" from="day_night" to="." method="_on_day_night_timeout"]
 [connection signal="timeout" from="mobs/spawner" to="." method="_on_spawner_timeout"]
 [connection signal="health_changed" from="Player/player" to="." method="_on_player_health_changed"]
+[connection signal="body_entered" from="on_magain" to="." method="_on_on_magain_body_entered"]
+[connection signal="body_exited" from="on_magain" to="." method="_on_on_magain_body_exited"]
 
 [editable path="CanvasLayer/PauseMenu"]

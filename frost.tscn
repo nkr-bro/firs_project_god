@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://bjnx2fcgm0aky"]
+
+[ext_resource type="Texture2D" uid="uid://vrfaexdetfsw" path="res://Coin_Gems/spr_coin_azu.png" id="1_301ks"]
+[ext_resource type="Script" uid="uid://bcoxcgb8ytf28" path="res://frost.gd" id="1_477p2"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_bnh22"]
+
+[node name="Frost" type="Area2D" unique_id=322408535]
+collision_mask = 32
+script = ExtResource("1_477p2")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1217834940]
+texture = ExtResource("1_301ks")
+hframes = 4
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1127928920]
+shape = SubResource("CircleShape2D_bnh22")
+
+[connection signal="area_entered" from="." to="." method="_on_area_entered"]

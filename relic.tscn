@@ -1,0 +1,29 @@
+[gd_scene format=3 uid="uid://hwmwm48ybmox"]
+
+[ext_resource type="Texture2D" uid="uid://b2e408hldfso" path="res://Coin_Gems/MonedaD.png" id="1_ei2k7"]
+[ext_resource type="Script" uid="uid://dwek61158jks3" path="res://relic.gd" id="1_ix2pe"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_ix2pe"]
+radius = 24.0
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_owlq6"]
+
+[node name="relic" type="CharacterBody2D" unique_id=55342782]
+collision_layer = 0
+script = ExtResource("1_ix2pe")
+
+[node name="pick" type="Area2D" parent="." unique_id=910969546]
+collision_mask = 2
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="pick" unique_id=1632518081]
+shape = SubResource("CircleShape2D_ix2pe")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1098474305]
+texture = ExtResource("1_ei2k7")
+hframes = 5
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=2080531816]
+shape = SubResource("CircleShape2D_owlq6")
+
+[connection signal="body_entered" from="pick" to="." method="_on_pick_body_entered"]
+[connection signal="body_exited" from="pick" to="." method="_on_pick_body_exited"]
