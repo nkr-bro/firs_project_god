@@ -12,7 +12,8 @@ The hardest parts for me were finding assets that fit together and fixing the an
 
 ### Screenshot
 
-![Gameplay screenshot](screenshot.png)
+<img width="1470" height="956" alt="Снимок экрана — 2026-12-09 в 19 42 31" src="https://github.com/user-attachments/assets/59d2a21f-ef23-4734-aa63-715122f17327" />
+
 
 ## How to play
 
