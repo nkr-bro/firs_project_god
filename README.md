@@ -36,3 +36,9 @@ The easiest way is to open the [game on itch.io](https://nkr-bro.itch.io/first-p
 | **Space** | Attack |
 | **Space** again during an attack | Combo |
 | **Esc** | Pause |
+| **Q** | Dash |
+| **E** | Open the shop when nearby |
+| **F** | Cast Meteor (40 gold) |
+| **G** | Cast Frost Bolt |
+| **R** | Pick up a nearby relic |
+| **T** | Place an Arcane Recall mark or return to it |
