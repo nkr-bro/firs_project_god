@@ -59,6 +59,7 @@ func skeleton_spawn(index:int):
 
 
 func _ready() -> void:
+	$CharacterBody2D.player = player
 	Global.kils_r = 0
 	Global.rel_r = 0
 	Xz.enemy_died.connect(on_enemy_lol)

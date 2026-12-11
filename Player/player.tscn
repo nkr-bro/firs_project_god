@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://cvj8b35xyvje7"]
 
-[ext_resource type="Script" uid="uid://croy77x4pm310" path="res://Player/player.gd" id="1_4ntmi"]
+[ext_resource type="Script" uid="uid://bycbixs3fp2rc" path="res://Player/player.gd" id="1_4ntmi"]
 [ext_resource type="Texture2D" uid="uid://4c138do6ukdf" path="res://EVil Wizard 2/Sprites/Idle.png" id="1_btcbx"]
 [ext_resource type="Texture2D" uid="uid://b3gfusggshmpo" path="res://EVil Wizard 2/Sprites/Attack2.png" id="2_00tjw"]
 [ext_resource type="Texture2D" uid="uid://b1txeir384ijj" path="res://EVil Wizard 2/Sprites/Jump.png" id="2_gwnis"]

@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://cat3x7m7l4ita"]
 
-[ext_resource type="Script" uid="uid://bbhoabhtnq4gq" path="res://skeleton_2.gd" id="1_5xh20"]
 [ext_resource type="Texture2D" uid="uid://dr5acjm7shg1" path="res://Skeletons_Free_Pack/Skeleton_Sword/Skeleton_White/Skeleton_Without_VFX/Skeleton_01_White_Attack1.png" id="1_77s1w"]
+[ext_resource type="Script" uid="uid://dhk7fv86s5re7" path="res://skeleton_3.gd" id="1_awkk6"]
 [ext_resource type="Texture2D" uid="uid://cmsvwjrg0hh56" path="res://Skeletons_Free_Pack/Skeleton_Sword/Skeleton_White/Skeleton_Without_VFX/Skeleton_01_White_Hurt.png" id="2_5xh20"]
 [ext_resource type="Texture2D" uid="uid://dkg3ykuxgyylt" path="res://Skeletons_Free_Pack/Skeleton_Sword/Skeleton_White/Skeleton_Without_VFX/Skeleton_01_White_Die.png" id="3_xfu2o"]
 [ext_resource type="Texture2D" uid="uid://ujpoxrrcgcxy" path="res://Skeletons_Free_Pack/Skeleton_Sword/Skeleton_White/Skeleton_Without_VFX/Skeleton_01_White_Idle.png" id="4_awkk6"]
@@ -449,7 +449,7 @@ size = Vector2(26, 19.5)
 
 [node name="CharacterBody2D" type="CharacterBody2D" unique_id=1866153633]
 collision_layer = 4
-script = ExtResource("1_5xh20")
+script = ExtResource("1_awkk6")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=820276301]
 position = Vector2(-3, 11)
@@ -497,6 +497,7 @@ scale = Vector2(0.19, 0.19)
 [connection signal="area_entered" from="mob_control/damage_mobs/HurtBox" to="mob_health" method="_on_hurt_box_area_entered"]
 [connection signal="area_entered" from="mob_control/damage_mobs/HitBox" to="." method="_on_hit_box_area_entered"]
 [connection signal="body_entered" from="mob_control/rangeata" to="." method="_on_rangeata_body_entered"]
+[connection signal="body_exited" from="mob_control/rangeata" to="." method="_on_rangeata_body_exited"]
 [connection signal="damage_recevied" from="mob_health" to="." method="_on_mob_health_damage_recevied"]
 [connection signal="no_health" from="mob_health" to="." method="_on_mob_health_no_health"]
 

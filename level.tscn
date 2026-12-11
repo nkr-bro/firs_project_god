@@ -17,6 +17,7 @@
 [ext_resource type="Script" uid="uid://bo71f7m4pe74" path="res://coin_save.gd" id="15_5pxul"]
 [ext_resource type="PackedScene" uid="uid://ocuapxdb7fco" path="res://pause.tscn" id="16_5pxul"]
 [ext_resource type="PackedScene" uid="uid://0jsyxlaqr5nh" path="res://conratcts.tscn" id="17_fedht"]
+[ext_resource type="PackedScene" uid="uid://cat3x7m7l4ita" path="res://skeleton_2.tscn" id="18_4c15r"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_aicyk"]
 texture = ExtResource("6_2orkt")
@@ -585,6 +586,9 @@ position = Vector2(1889, 337)
 
 [node name="Marker2D41" type="Marker2D" parent="SpawnPoints" unique_id=755506250]
 position = Vector2(2182, 337)
+
+[node name="CharacterBody2D" parent="." unique_id=1866153633 instance=ExtResource("18_4c15r")]
+position = Vector2(-286, 536)
 
 [connection signal="pressed" from="CanvasLayer/PauseMenu/Panel/VBoxContainer/reume" to="Manager" method="_on_reume_pressed"]
 [connection signal="pressed" from="CanvasLayer/PauseMenu/Panel/VBoxContainer/save" to="Manager" method="_on_save_pressed"]
